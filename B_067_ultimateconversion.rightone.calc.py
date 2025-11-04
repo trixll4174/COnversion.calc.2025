@@ -189,7 +189,7 @@ def main():
             break
 
         result = convert_units(amount, from_unit_norm, to_unit_norm, globals()[f"{unit_type}_units"])
-        print(f"\n{amount} {from_unit_norm} = {result:.10f} {to_unit_norm}\n")
+        print(f"\n{amount} {from_unit_norm} = {result:.2f} {to_unit_norm}\n")
 
 
 if __name__ == "__main__":
